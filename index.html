@@ -3,61 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ziyodullo Rakhmonberdiev — full-stack developer va raqamli mahsulotlar yaratuvchisi.">
-  <title>Ziyodullo Rakhmonberdiev — Developer</title>
+  <meta name="description" content="Ziyodullo Rakhmonberdiev — full-stack developer va digital product builder.">
+  <title>Ziyodullo Rakhmonberdiev</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="topbar">
-      <a class="wordmark" href="#top">ZR<span>·</span></a>
-      <nav aria-label="Sahifa bo‘limlari"><a href="#work">Ishlar</a><a href="#about">Men haqimda</a><a href="#contact">Aloqa</a></nav>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Rang mavzusini almashtirish">◐</button>
+  <div class="site-shell">
+    <header class="nav-bar">
+      <a class="logo" href="#home" aria-label="Bosh sahifa">ZR<span>·</span></a>
+      <nav aria-label="Asosiy navigatsiya"><a href="#work">Ishlar</a><a href="#stack">Stack</a><a href="#contact">Aloqa</a></nav>
+      <button class="theme-button" id="theme-toggle" type="button" aria-label="Mavzuni almashtirish">◐</button>
     </header>
 
-    <main id="top">
-      <section class="intro">
-        <div class="intro-avatar"><img src="assets/portrait.png" alt="Ziyodullo Rakhmonberdiev"></div>
-        <div class="intro-copy">
-          <p class="mono muted">Salom, men</p>
-          <h1>Ziyodullo Rakhmonberdiev<span class="blue">.</span></h1>
-          <p class="lede">Full-stack developer va digital product builder. Men biznes g‘oyalarini foydalanuvchi uchun sodda, jamoa uchun ishonchli mahsulotlarga aylantiraman.</p>
-          <p class="availability"><i></i> Hozir yangi loyihalar uchun ochiqman <span>·</span> Farg‘ona / Toshkent</p>
+    <main id="home">
+      <section class="hero reveal">
+        <div class="avatar-wrap"><img src="assets/portrait.png" alt="Ziyodullo Rakhmonberdiev"></div>
+        <p class="eyebrow">Salom, men</p>
+        <h1>Ziyodullo Rakhmonberdiev<span class="accent">.</span></h1>
+        <p class="hero-text">Full-stack developer va digital product builder. G‘oyalarni sodda, foydali va uzoq ishlaydigan raqamli mahsulotlarga aylantiraman.</p>
+        <p class="status"><span class="status-dot"></span>Yangi loyihalar uchun ochiqman <span class="separator">·</span> Farg‘ona / Toshkent</p>
+      </section>
+
+      <section class="intro-block reveal">
+        <p class="eyebrow">01 / Men haqimda</p>
+        <div><p class="big-copy">Men web, avtomatlashtirish va yaxshi foydalanuvchi tajribasi kesishmasida ishlayman.</p><p class="plain-copy">React, Next.js va Node.js yordamida saytlar, CRM tizimlari, webinar platformalari, Telegram botlar va API integratsiyalar quraman. Yaxshi kod men uchun faqat ishlaydigan kod emas — u tushunarli va kengaytiriladigan mahsulotning bir qismi.</p></div>
+      </section>
+
+      <section class="content-block reveal" id="work">
+        <div class="block-heading"><p class="eyebrow">02 / Tanlangan ishlar</p><a href="mailto:ziyodillo808@gmail.com?subject=Portfolio%20ishlari">Barchasi →</a></div>
+        <div class="work-grid">
+          <a class="work-card" href="https://www.ferganamedia.uz/" target="_blank" rel="noopener"><span class="work-index">01</span><strong>Fergana Media</strong><small>Media platforma · Web development</small><span class="external">↗</span></a>
+          <a class="work-card" href="https://balancegroup.uz/" target="_blank" rel="noopener"><span class="work-index">02</span><strong>Balance Group</strong><small>Corporate website · Frontend</small><span class="external">↗</span></a>
+          <a class="work-card" href="https://universitas-nordica.vercel.app/" target="_blank" rel="noopener"><span class="work-index">03</span><strong>Nordik Universiteti</strong><small>Education platform · Landing</small><span class="external">↗</span></a>
+          <div class="work-card muted-card"><span class="work-index">04</span><strong>CRM &amp; Dashboardlar</strong><small>KPI · Moliya · Jamoa boshqaruvi</small><span class="external">+</span></div>
+          <div class="work-card muted-card"><span class="work-index">05</span><strong>Telegram botlar</strong><small>Avtomatlashtirish · API integratsiya</small><span class="external">+</span></div>
         </div>
       </section>
 
-      <section class="statement section" id="about">
-        <p class="mono section-title">01 / PROFIL</p>
-        <div class="statement-grid"><h2>Web, avtomatlashtirish va yaxshi <a href="#work">tajriba</a> orasidagi bog‘lamani quraman.</h2><div class="body-copy"><p>React, Next.js va Node.js yordamida saytlar, CRM tizimlari, webinar platformalari, Telegram botlar va API integratsiyalar ishlab chiqaman.</p><p>Men uchun yaxshi kod — faqat ishlaydigan kod emas. U tushunarli, kengaytiriladigan va odamlar foydalanishni xohlaydigan mahsulotning bir qismi bo‘lishi kerak.</p></div></div>
-      </section>
+      <section class="content-block reveal" id="stack"><p class="eyebrow">03 / Men foydalanadigan vositalar</p><div class="stack-layout"><h2>Vazifaga mos stack.</h2><div class="stack-list"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>REST API</span><span>Telegram Bot API</span><span>Tailwind CSS</span><span>Git &amp; GitHub</span><span>AI tools</span></div></div></section>
 
-      <section class="section" id="work">
-        <div class="section-heading"><p class="mono section-title">02 / TANLANGAN ISHLAR</p><a class="small-link" href="mailto:ziyodillo808@gmail.com?subject=Portfolio%20ishlari">Barcha ishlar →</a></div>
-        <div class="work-list">
-          <a class="work-row" href="https://www.ferganamedia.uz/" target="_blank" rel="noopener"><span class="work-number">01</span><span class="work-name">Fergana Media</span><span class="work-desc">Media platforma · Web development</span><span class="work-arrow">↗</span></a>
-          <a class="work-row" href="https://balancegroup.uz/" target="_blank" rel="noopener"><span class="work-number">02</span><span class="work-name">Balance Group</span><span class="work-desc">Corporate website · Frontend</span><span class="work-arrow">↗</span></a>
-          <a class="work-row" href="https://universitas-nordica.vercel.app/" target="_blank" rel="noopener"><span class="work-number">03</span><span class="work-name">Nordik Universiteti</span><span class="work-desc">Education platform · Landing</span><span class="work-arrow">↗</span></a>
-          <div class="work-row work-static"><span class="work-number">04</span><span class="work-name">CRM &amp; Dashboardlar</span><span class="work-desc">KPI · Moliya · Jamoa boshqaruvi</span><span class="work-arrow">+</span></div>
-          <div class="work-row work-static"><span class="work-number">05</span><span class="work-name">Telegram botlar</span><span class="work-desc">Avtomatlashtirish · API integratsiya</span><span class="work-arrow">+</span></div>
-        </div>
-      </section>
+      <section class="content-block reveal experience"><p class="eyebrow">04 / Tajriba</p><div class="experience-list"><article><time>2026</time><div><b>AsosIT</b><h3>Web Developer</h3><p>Webinar saytlar, Telegram botlar, CRM integratsiyalari va chatbotlar.</p></div></article><article><time>2025</time><div><b>RTI Project</b><h3>Bitrix mutaxassisi</h3><p>Saytlarni qo‘llab-quvvatlash, kontent boshqaruvi va mahsulot taqdimoti.</p></div></article><article><time>2024 — 2025</time><div><b>FASSCO</b><h3>Frontend developer / PM</h3><p>Mijoz talablari, API integratsiyasi, deploy va jamoa muvofiqlashtirish.</p></div></article></div></section>
 
-      <section class="section two-col">
-        <div><p class="mono section-title">03 / TEXNOLOGIYALAR</p><h2 class="section-lead">Har bir vazifaga mos vosita.</h2></div>
-        <div class="tag-cloud"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>REST API</span><span>Telegram Bot API</span><span>Tailwind CSS</span><span>Git &amp; GitHub</span><span>AI tools</span></div>
-      </section>
-
-      <section class="section two-col experience">
-        <div><p class="mono section-title">04 / TAJRIBA</p><h2 class="section-lead">Koddan tashqari ham quraman.</h2></div>
-        <div class="timeline"><article><div class="timeline-meta"><span>2026</span><span>AsosIT</span></div><h3>Web Developer</h3><p>Webinar saytlar, Telegram botlar, CRM integratsiyalari va chatbotlar.</p></article><article><div class="timeline-meta"><span>2025</span><span>RTI Project</span></div><h3>Bitrix mutaxassisi</h3><p>Saytlarni qo‘llab-quvvatlash, kontent boshqaruvi va mahsulot taqdimoti.</p></article><article><div class="timeline-meta"><span>2024 — 2025</span><span>FASSCO</span></div><h3>Frontend developer / PM</h3><p>Mijoz talablari, API integratsiyasi, deploy va jamoa muvofiqlashtirish.</p></article></div>
-      </section>
-
-      <section class="contact section" id="contact"><p class="mono section-title">05 / BOG‘LANISH</p><h2>Sizda g‘oya bor. <a href="mailto:ziyodillo808@gmail.com">Men uni qurishga tayyorman<span class="blue">.</span></a></h2><div class="contact-bottom"><p>Yangi loyiha, hamkorlik yoki shunchaki salomlashish uchun yozing.</p><div class="socials"><a href="mailto:ziyodillo808@gmail.com">Email ↗</a><a href="https://t.me/ziyodullo_1130" target="_blank" rel="noopener">Telegram ↗</a><a href="https://github.com/ZiyodulloRakhmonberdiev" target="_blank" rel="noopener">GitHub ↗</a><a href="https://linkedin.com/in/ziyodullo-rakhmonberdiev-b79a41241/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></section>
+      <section class="contact-block reveal" id="contact"><p class="eyebrow">05 / Bog‘lanish</p><h2>Biror narsa quryapsizmi?<br><a href="mailto:ziyodillo808@gmail.com">Birga quramiz<span class="accent">.</span></a></h2><p class="plain-copy">Yangi loyiha, hamkorlik yoki shunchaki salomlashish uchun yozing.</p><div class="social-links"><a href="mailto:ziyodillo808@gmail.com">Email ↗</a><a href="https://t.me/ziyodullo_1130" target="_blank" rel="noopener">Telegram ↗</a><a href="https://github.com/ZiyodulloRakhmonberdiev" target="_blank" rel="noopener">GitHub ↗</a><a href="https://linkedin.com/in/ziyodullo-rakhmonberdiev-b79a41241/" target="_blank" rel="noopener">LinkedIn ↗</a></div></section>
     </main>
-    <footer><span>© 2027 Ziyodullo Rakhmonberdiev</span><span>Made with curiosity &amp; code</span><a href="#top">Yuqoriga ↑</a></footer>
+    <footer><span>© 2027 Ziyodullo Rakhmonberdiev</span><span>Made with curiosity &amp; code</span><a href="#home">Yuqoriga ↑</a></footer>
   </div>
   <script src="script.js"></script>
 </body>
